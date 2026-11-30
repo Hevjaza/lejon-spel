@@ -1,280 +1,222 @@
 {
  "_info": "Analysanteckningar (svenska + engelska källor). Nycklar: '<produkt>-<omgång>-<matchnr>' för fotboll, 'V75_<id>-<avd>' för trav. Uppdateras av Grok Bot-rutinen. Anteckningar visas bara om lagnamnen matchar omgången.",
  "football": {
-  "stryktipset-4981-1": {
-   "match": "Ipswich – Aston Villa",
-   "sv": "Betbuilders-modellen 30-26-45, nära folket. Ingen tydlig spik.",
-   "en": "Football365 tippar X: Villa utan seger i sex matcher efter CL-förlusten mot Galatasaray. Onana och Ruggeri borta, Cash osäker (Sports Mole). Ipswich: Leif Davis osäker."
+  "europatipset-2630-1": {
+   "match": "Brentford – Arsenal",
+   "sv": "Spelkanalen: 2 (72 % konfidens). Brentford saknar Igor Thiago (avstängd) och flera backar (Hickey, Collins, Henry). Edgeanalytics: tvåan överstreckad.",
+   "en": "Squawka tippar 0-1 och under 2,5 mål. Sports Mole: Saka och Zubimendi borta till ca 20 dec, Rice osäker (dött lår). DeepPreviews: Brentford har 14-3 i målskillnad på sex hemmamatcher, Arsenal spelar tre matcher på sju dagar."
   },
-  "stryktipset-4981-2": {
-   "match": "Man Utd – Brentford",
-   "sv": "Sportbladet: krisande United går inte att lita på. Betbuilders-modellen 53 % på 1.",
-   "en": "Goal.com och The Stats Zone: United långt ner i tabellen, Brentford i fin form efter 4-0 mot Everton."
+  "europatipset-2630-2": {
+   "match": "Manchester City – Leeds",
+   "sv": "Spelkanalen spikar 1 (78 % konfidens). City saknar Semenyo; Leeds saknar Mateo Joseph och avstängde Jayden Bogle.",
+   "en": "The Stats Zone och The90Pro räknar med en tät match där City vinner med 1-0 eller 2-0."
   },
-  "stryktipset-4981-3": {
-   "match": "Leeds – Coventry",
-   "sv": "Spelkanalen spikar 1. Betbuilders: krysset har värde (modellen 26 % mot folkets 15 %).",
-   "en": "Coventry saknar flera spelare, bl.a. Awoniyi och Woolfenden (Leeds United, FotMob). Squawka tror på 1-0."
+  "europatipset-2630-3": {
+   "match": "Liverpool – Sunderland",
+   "sv": "Spelkanalen: 1 men bara 58 % konfidens. Liverpool i formsvacka (0-3 mot Nottingham), Gakpo och Ekitiké borta. Edgeanalytics: ettan klart överstreckad (88 % mot marknadens 72 %).",
+   "en": "FPL Dave och Squawka: Liverpool vinner en tät match, troligast 1-0. Sunderland saknar bl.a. Xhaka och Brobbey (Sports Mole m.fl.)."
   },
-  "stryktipset-4981-4": {
-   "match": "Birmingham – Bolton",
-   "sv": "Stryktipsetdata: ettan något övertippad (folket 69 % mot oddsen 62 %).",
-   "en": "Engelska modeller ger Birmingham 59–69 %, troligast 2-0 eller 2-1 (Footy Stat Machine, Pundict, The Pundit)."
+  "europatipset-2630-4": {
+   "match": "Newcastle – Man Utd",
+   "sv": "Spelkanalen: 1 (45 % konfidens). Edgeanalytics: ettan överstreckad, X och 2 understreckade.",
+   "en": "United ligger 19:e med 8 poäng och är utan seger i tio ligamatcher (Premier League News Now). Maguire avstängd, Sesko och Baleba borta, Rashford tveksam (Sports Mole). Squawka tippar 2-1, SoccerNews: Newcastle 'draw no bet'."
   },
-  "stryktipset-4981-5": {
-   "match": "Derby – Watford",
-   "sv": "Sportbladet spikar Derby. Spelkanalen tippar 1.",
+  "europatipset-2630-5": {
+   "match": "Chelsea – Crystal Palace",
+   "sv": "Spelkanalen: 1 (72 % konfidens). Palace saknar Mateta och Pino (avstängda) samt Riad och Sarr (skadade). Edgeanalytics: ettan överstreckad (79 % mot 60 %).",
+   "en": "Squawka och SoccerNews ger Chelsea 61–65 % och tippar 2-1."
+  },
+  "europatipset-2630-6": {
+   "match": "Aston Villa – Everton",
+   "sv": "Spelkanalen: 1 (50 % konfidens). Everton saknar avstängde Tarkowski. Edgeanalytics: krysset överstreckat.",
+   "en": "Engelska modeller (ats.io, Predicted Edge) ger Villa en liten favoritroll, troligast 2-1 och över 2,5 mål."
+  },
+  "europatipset-2630-7": {
+   "match": "Bournemouth – Brighton",
+   "sv": "Spelkanalen: 1 (50 % konfidens). Brighton saknar Mitoma och Ferguson, Bournemouth har spelat Europa League i veckan. Folket och marknaden ligger nära varandra.",
+   "en": "Verdict.football och BetMGM: Bournemouth liten favorit (43–45 %), troligast 2-1."
+  },
+  "europatipset-2630-8": {
+   "match": "Hull – Nottingham",
+   "sv": "Spelkanalen: 2 (55 % konfidens). Edgeanalytics: ettan kraftigt överstreckad (43 % mot marknadens 24 %) – omgångens största streckobalans.",
+   "en": "FPL Dave: jämn match, Hull obesegrade hemma, modellen tror mest på 1-0 till Forest. Hull saknar bl.a. Targett och Iroegbunam."
+  },
+  "europatipset-2630-9": {
+   "match": "Barcelona – Atlético Madrid",
+   "sv": "Spelkanalen: 1 (62 % konfidens). Atlético har vunnit fem raka i ligan men saknar Lookman och Sørloth. Barça saknar avstängde Fermín López.",
+   "en": "Mes Gazette och Starting11 tippar 2-1 till Barcelona."
+  },
+  "europatipset-2630-10": {
+   "match": "Como – Cremonese",
+   "sv": "Spelkanalen: 1 (78 % konfidens), cupmatch (Coppa Italia) med risk för rotation. Spelkanalen pekar ut krysset som understreckat.",
    "en": null
   },
-  "stryktipset-4981-6": {
-   "match": "Millwall – Burnley",
-   "sv": "Betbuilders-modellen 49-25-25, nära folket. Spelkanalen: 1 med 45 % säkerhet.",
+  "europatipset-2630-11": {
+   "match": "Frankfurt – Dortmund",
+   "sv": "Spelkanalen: 2 (55 % konfidens). Cupmatch (DFB-Pokal) – inga bekräftade nyckelavbräck hittade. Folket och oddsen ligger nära varandra.",
    "en": null
   },
-  "stryktipset-4981-7": {
-   "match": "West Brom – Bristol City",
-   "sv": "Sportbladet jagar skräll: tvåan streckas lågt och ska med. Stryktipsetdata: ettan övertippad.",
-   "en": "Engelska modeller ger West Brom 53–59 % (Sports Mole m.fl.)."
-  },
-  "stryktipset-4981-8": {
-   "match": "QPR – Sheffield Utd",
-   "sv": "Sportbladet spikar QPR.",
+  "europatipset-2630-12": {
+   "match": "Bochum – Augsburg",
+   "sv": "Spelkanalen: 2 (55 % konfidens) men varnar: Augsburg saknar flera backar (bl.a. Gouweleeuw) och Bochum slog ut Augsburg i fjolårets cup. Öppen match.",
    "en": null
   },
-  "stryktipset-4981-9": {
-   "match": "West Ham – Stoke",
-   "sv": "Sportbladet: mycket bra favoritspik, West Ham har skapat mest chanser i alla fyra matcher under Scott Parker. Betbuilders: veckans spik (modellen 64 %).",
-   "en": "Sports Mole och engelska modeller ger West Ham 56–61 %, troligast 2-0 eller 1-1."
-  },
-  "stryktipset-4981-10": {
-   "match": "Wrexham – Portsmouth",
-   "sv": "Ingen expertanalys hittad. Folket och oddsen ligger nära varandra.",
-   "en": null
-  },
-  "stryktipset-4981-11": {
-   "match": "Luton – Oxford",
-   "sv": "Sportbladet: vettig spik. Luton toppar formtabellen (7 vinster och 1 kryss på 8 matcher). Oxford saknar Dembele och Helik.",
-   "en": null
-  },
-  "stryktipset-4981-12": {
-   "match": "Sheffield W – Reading",
-   "sv": "Sportbladet: avslag på ettan, spela X2. Betbuilders: folkets fälla (modellen 38 % på 1).",
-   "en": null
-  },
-  "stryktipset-4981-13": {
-   "match": "Wycombe – Bradford",
-   "sv": "Sportbladet: värdespik på 1. Wareham 5 mål på 5 matcher, Bradford saknar Pointon och har 3 bortamål på 450 minuter.",
-   "en": null
-  },
-  "europatipset-2629-1": {
-   "match": "Arsenal – Man City",
-   "sv": "Spelkanalen: 1 (55 % säkerhet). Arsenal leder serien med sex poäng.",
-   "en": "Saka och Zubimendi borta, Raya stort frågetecken (Sports Mole, talkSPORT). City utan seger på fyra PL-matcher, Semenyo borta. RotoWire tippar 1-1."
-  },
-  "europatipset-2629-2": {
-   "match": "Sunderland – Tottenham",
-   "sv": "Spelkanalen: 2 (55 %). Stryktipsetdata: tvåan övertippad.",
-   "en": "Sunderland saknar Xhaka, Brobbey och Diarra. Spurs saknar Tel och Savio (The Standard, Forebet)."
-  },
-  "europatipset-2629-3": {
-   "match": "Brighton – Newcastle",
-   "sv": "Spelkanalen: 1 (65 %). Stryktipsetdata: ettan övertippad (74 % mot 62 %).",
-   "en": "Brighton utan skador, Newcastle saknar Joelinton (Lineup Builder, Sports Mole)."
-  },
-  "europatipset-2629-4": {
-   "match": "Crystal Palace – Hull",
-   "sv": "Spelkanalen: 1 (62 %) mot nykomlingen Hull.",
-   "en": "Hull slog Brighton förra omgången (Sports Mole)."
-  },
-  "europatipset-2629-5": {
-   "match": "Fulham – Bournemouth",
-   "sv": "Spelkanalen: kupongens öppnaste match, lutar 2 (45 %). Bournemouth har fem raka PL-segrar.",
-   "en": "Bournemouth saknar Juanlu Sánchez, Fulham reservmålvakten Lecomte (Lineup Builder)."
-  },
-  "europatipset-2629-6": {
-   "match": "Como – Juventus",
-   "sv": "Spelkanalen: 1 (50 %). Juventus saknar Yildiz och Kalulu, oro kring tränaren Spalletti.",
-   "en": null
-  },
-  "europatipset-2629-7": {
-   "match": "Real Sociedad – Sevilla",
-   "sv": "Stryktipsetdata: ettan kraftigt övertippad (67 % mot oddsen 45 %).",
-   "en": null
-  },
-  "europatipset-2629-8": {
-   "match": "Dortmund – Leverkusen",
-   "sv": "Stryktipsetdata: ettan kraftigt övertippad (72 % mot oddsen 46 %).",
-   "en": "Dortmund spelade 1-1 mot Arsenal i CL i tisdags (Sports Mole)."
-  },
-  "europatipset-2629-9": {
-   "match": "FC Köpenhamn – Midtjylland",
-   "sv": "Ingen expertanalys hittad.",
-   "en": null
-  },
-  "europatipset-2629-10": {
-   "match": "Västerås – Hammarby",
-   "sv": "Spelkanalen: spik 2 (78 %). Sista omgången, Hammarby tar guldet med vinst (hammarby-if.se).",
-   "en": null
-  },
-  "europatipset-2629-11": {
-   "match": "IFK Göteborg – Sirius",
-   "sv": "Sirius kan bara ta guldet om Hammarby tappar poäng.",
-   "en": null
-  },
-  "europatipset-2629-12": {
-   "match": "Djurgården – Häcken",
-   "sv": "Ingen expertanalys hittad.",
-   "en": null
-  },
-  "europatipset-2629-13": {
-   "match": "Degerfors – Örgryte",
-   "sv": "Spelkanalen: 1 (55 %).",
+  "europatipset-2630-13": {
+   "match": "St Johnstone – St. Mirren",
+   "sv": "Spelkanalen: 1 (62 % konfidens). St Mirren har lång skadelista och bytte nyligen tränare. Folket ligger högt på ettan (60 % mot oddsens 43 %).",
    "en": null
   }
  },
  "trav": {
-  "V75_2026-11-28_5_5-1": {
-   "sv": "Spik 5 Fine Manners hos Sportbladet, SverigeTravet, Hurbra och Travcash. Första motbud 11 Iaintnoquitter (fyra segrar på fem senaste) men från spår 11.",
+  "V75_2026-12-05_6_5-1": {
+   "sv": "Travnet (tidiga tankar): 4 Tangerina etta, därefter 2 Lucky Silver (två raka segrar, högst poäng enligt Travronden) och 5 Nikki Lane. Rank 4-2-5-3-6.",
    "en": null
   },
-  "V75_2026-11-28_5_5-2": {
-   "sv": "Öppet lopp. Hurbra rankar 3-4-7-1. SverigeTravet: 3 Hola Que Tal, dubblar med 4 Capo.",
+  "V75_2026-12-05_6_5-2": {
+   "sv": "Travnet spikar 3 Prince Harry (Håkan Arvidsson har höga tankar). Hot: 1 Mr Gaagaa (Björn Goop) och 11 Halina S.H. Rank 3-1-11-6-2.",
    "en": null
   },
-  "V75_2026-11-28_5_5-3": {
-   "sv": "Spik 3 Double Deceiver hos Hurbra och SverigeTravet. Hot: 2 Stens Rubin, 6 Makalu Doc och 10 Diva Ek.",
+  "V75_2026-12-05_6_5-3": {
+   "sv": "Gulddivisionen. Travnet: 9 Baron Tilly etta, 8 Bicc's Tobee (comeback efter lång paus) och 1 Dancer Brodde. Travronden: 10 Boscha Diablo från bakspår. Rank 9-8-1-10-7.",
    "en": null
   },
-  "V75_2026-11-28_5_5-4": {
-   "sv": "Omgångens svåraste. Nr 7–15 har 20 meters tillägg. Hurbra rankar 6-11-2-14, Sportbladet kallar 6 Haute Couture ett måstestreck. 8 Budets Hildur och 13 Anna K.J. är strukna.",
+  "V75_2026-12-05_6_5-4": {
+   "sv": "Travnet: 11 Masters DunderBeda etta, 1 Frances Will (snabb från volten) och 9 Good Guessing. Rank 11-1-9-5-7.",
    "en": null
   },
-  "V75_2026-11-28_5_5-5": {
-   "sv": "SverigeTravet och Sportbladet gillar 5 Tangelo Lane (tre raka segrar). Främsta gardering: 6 Justice for All. 2 Bransbys Saga och 3 Padron är strukna.",
+  "V75_2026-12-05_6_5-5": {
+   "sv": "Travnet: 2 Five Billion 'bra segerchans', därefter 5 Tactical och 9 Pauhunri Boko. Rank 2-5-9-1-10.",
    "en": null
   },
-  "V75_2026-11-28_5_5-6": {
-   "sv": "Sportbladet spikar 7 Barn Bank: tre starter i år, tre segrar.",
+  "V75_2026-12-05_6_5-6": {
+   "sv": "Travnet: 5 Headstrong etta, 6 Neil Jung och 9 D'artagnan Face (galopprisk). Rank 5-6-9-11-10. Travronden: en häst struken, 14 kvar.",
    "en": null
   },
-  "V75_2026-11-28_5_5-7": {
-   "sv": "Öppet: fyra hästar har 12–20 % streck. Sportbladet varnar för 4 Joker Ima som kliver ned i klass. 12 Cabello och 3 Sir Tooma är strukna.",
+  "V75_2026-12-05_6_5-7": {
+   "sv": "Travnet: 2 Langli etta, 7 Monster Wine (kanonform) och 12 Godfather. Rank 2-7-12-6-11.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-1": {
+   "sv": "Sportbladet spikar 6 Florio I.T. (två raka segrar, ensamt springspår). Motbud 8 Funny Guy, skräll 2 Good Habit.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-2": {
+   "sv": "Sportbladet spikar 1 Qule Sting (kvick, håller innerspåret). Motbud 2 Reilly Westwood (folkets storfavorit), skräll 12 Honor Combo.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-3": {
+   "sv": "Sportbladet spikar 1 Mizai (klar spetsfavorit). Motbud 7 Kinky Boots och 8 Epsom As, skräll 2 Versace Face (folkets favorit).",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-4": {
+   "sv": "Sportbladet: tipsetta 10 Always V.G. men garderar brett. Motbud 5 Stella Cadente D.E. och 1 Sunlight Prince. Måstestreck 7 Måneskin. Folket ligger tungt på 4 Flys Unexpected.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-5": {
+   "sv": "Sportbladet: 5 Granbarksborren etta, motbud 3 Vejmo Kungen och 6 Alm Jerker. Måstestreck 9 Stavre Maggan.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-6": {
+   "sv": "Sportbladet: 1 Global Gladiator etta men garderar. Motbud 5 Golden Tones och 7 Muscle Valley. Måstestreck 2 Penny Sting.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-7": {
+   "sv": "Sportbladet: 7 Warhol etta, motbud 1 Evergreen Bar och 10 Full Speed Forward, skräll 9 Hercules Godiva.",
+   "en": null
+  },
+  "V86_2026-12-02_40_1-8": {
+   "sv": "Sportbladet: 2 You to Gangster klar etta (möjligt spikbud). Motbud 5 Hickovelocissimo (spetsfavorit) och 8 Hatrick Match (folkets storfavorit). Skräll 1 Daisy Vik.",
    "en": null
   }
  },
  "links": {
   "sv": [
    {
-    "title": "Stryktipset & Europatipset – streck och odds",
-    "site": "Svenska Spel (live-data 26 nov 15:34)",
-    "href": "https://spela.svenskaspel.se/stryktipset"
+    "title": "Europatipset – streck och odds",
+    "site": "Svenska Spel (live-data 30 nov 09:30)",
+    "href": "https://spela.svenskaspel.se/europatipset"
    },
    {
-    "title": "Stryktipset 28/11: Expertens guldspikar",
-    "site": "Sportbladet",
-    "href": "https://www.aftonbladet.se/sportbladet/speltips/a/8PmeP2/stryktipset-28-11-expertens-guldspikar-till-jackpotten"
-   },
-   {
-    "title": "Stryktipset 28/11: Krisande United",
-    "site": "Sportbladet",
-    "href": "https://www.aftonbladet.se/sportbladet/speltips/a/kMJ2ya/stryktipset-28-11-krisande-united-gar-inte-att-lita-pa-just-nu"
-   },
-   {
-    "title": "Stryktipset v.48 – modell mot folket",
-    "site": "Betbuilders",
-    "href": "https://www.betbuilders.ai/stryktipset"
-   },
-   {
-    "title": "Stryktipset & Europatipset – folket mot oddsen",
-    "site": "Stryktipsetdata.se",
-    "href": "https://stryktipsetdata.se/stryktipset/tips"
-   },
-   {
-    "title": "Europatipset 29/11 – spik på Hammarby",
+    "title": "Europatipset 2/12 – spik på Manchester City",
     "site": "Spelkanalen",
-    "href": "https://spelkanalen.se/speltips/europatipset-omgang-2629"
+    "href": "https://spelkanalen.se/speltips/europatipset-omgang-2630"
+   },
+   {
+    "title": "Europatipset 2 dec – folket mot marknaden",
+    "site": "Edgeanalytics",
+    "href": "https://edgeanalytics.se/europatipset"
+   },
+   {
+    "title": "V86-tips Bergsåker/Solvalla 2 december",
+    "site": "Sportbladet Trav365",
+    "href": "https://www.aftonbladet.se/sportbladet/trav365/a/5366G6/v86-tips-analys-v86-system-bergsaker-och-solvalla-2-december-jackpott-16-miljoner"
+   },
+   {
+    "title": "Tidiga tankar V75 Åby 5 december",
+    "site": "Travnet",
+    "href": "https://travnet.se/tidiga-tankar-dags-for-perssons-stjarna/"
+   },
+   {
+    "title": "Fulla fält till Åbys V75-omgång",
+    "site": "Travronden",
+    "href": "https://www.travronden.se/travsport/travtavling/svenska-lopp/v75/a/fulla-falt-till-abys-v75-omgang"
    },
    {
     "title": "V75 och V86 – startlistor, streck och odds",
-    "site": "ATG (live-data 26 nov)",
+    "site": "ATG",
     "href": "https://www.atg.se/spel/V75"
-   },
-   {
-    "title": "V75-tips Solvalla 28 november",
-    "site": "Sportbladet Trav365",
-    "href": "https://www.aftonbladet.se/sportbladet/trav365/a/LoAE1R/v75-tips-lordag-28-november-pa-solvalla-analys-spikar-skrallar-och-system-jackpott-40-miljoner"
-   },
-   {
-    "title": "V75 tips lördag 28 november",
-    "site": "SverigeTravet",
-    "href": "https://www.sverigetravet.se/v75-tips/v75-tips-lordag-28-november-2026"
-   },
-   {
-    "title": "V75 Solvalla – spikar och system",
-    "site": "Hurbra",
-    "href": "https://hurbra.se/v75-solvalla-28-november-2026/"
-   },
-   {
-    "title": "Tre tippar V75 Solvalla 28/11",
-    "site": "Travcash",
-    "href": "https://travcash.se/v75-tips/tre-tippar-v75-solvalla-28-11/"
    }
   ],
   "en": [
    {
-    "title": "Arsenal injury list vs Man City",
+    "title": "Brentford vs Arsenal prediction",
+    "site": "Squawka",
+    "href": "https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-arsenal-02-12-26-premier-league/"
+   },
+   {
+    "title": "Arsenal injury list vs Brentford",
     "site": "Sports Mole",
-    "href": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/raya-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-man-city_609872.html"
+    "href": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/rice-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-brentford_610123.html"
    },
    {
-    "title": "Arsenal vs Man City prediction & team news",
-    "site": "RotoWire",
-    "href": "https://www.rotowire.com/soccer/article/arsenal-vs-manchester-city-prediction-predicted-lineups-team-news-148253"
+    "title": "Brentford vs Arsenal preview",
+    "site": "DeepPreviews",
+    "href": "https://deeppreviews.com/previews/brentford-vs-arsenal-2026-12-02"
    },
    {
-    "title": "Where to watch Arsenal vs Man City + team news",
-    "site": "talkSPORT",
-    "href": "https://talksport.com/football/4732915/where-to-watch-arsenal-vs-man-city-time-score-tv-channel/"
-   },
-   {
-    "title": "Ipswich vs Aston Villa prediction",
-    "site": "Football365",
-    "href": "https://www.football365.com/match-preview/ipswich-vs-aston-villa-prediction-enciso-to-shine-as-team-news-revealed"
-   },
-   {
-    "title": "Aston Villa injury news for Ipswich",
+    "title": "Man Utd injury list vs Newcastle",
     "site": "Sports Mole",
-    "href": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/injuries-and-suspensions/onana-cash-ruggeri-latest-aston-villa-injury-list-for-ipswich-clash_609808.html"
+    "href": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/maguire-out-sesko-rashford-latest-man-united-injury-suspension-list-vs-newcastle_610118.html"
    },
    {
-    "title": "Man Utd vs Brentford preview",
-    "site": "Goal.com",
-    "href": "https://www.goal.com/en/news/manchester-united-brentford-premier-league-preview/blt769b504b81f77619"
+    "title": "Newcastle vs Man Utd prediction",
+    "site": "Squawka",
+    "href": "https://www.squawka.com/us/news/premier-league/match-preview-newcastle-vs-manchester-united-02-12-26-premier-league/"
    },
    {
-    "title": "Leeds vs Coventry team news",
-    "site": "Leeds United",
-    "href": "https://www.leedsunited.com/en/news/the-latest-team-news-and-daniel-farkes-coventry-expectations"
+    "title": "Hull vs Nottingham Forest prediction",
+    "site": "FPL Dave",
+    "href": "https://www.fpldave.com/premier-league/predictions/hull-vs-nottingham-forest"
    },
    {
-    "title": "West Ham vs Stoke preview",
-    "site": "Sports Mole",
-    "href": "https://www.sportsmole.co.uk/football/west-ham-united/preview/west-ham-vs-stoke-prediction-team-news-lineups_609898.html"
+    "title": "Liverpool vs Sunderland prediction",
+    "site": "FPL Dave",
+    "href": "https://www.fpldave.com/premier-league/predictions/liverpool-vs-sunderland"
    },
    {
-    "title": "West Brom vs Bristol City preview",
-    "site": "Sports Mole",
-    "href": "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-bristol-city-prediction-team-news-lineups_609910.html"
+    "title": "Chelsea vs Crystal Palace prediction",
+    "site": "Squawka",
+    "href": "https://www.squawka.com/us/news/premier-league/match-preview-chelsea-vs-crystal-palace-02-12-26-premier-league/"
    },
    {
-    "title": "Tottenham XI vs Sunderland",
-    "site": "The Standard",
-    "href": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-sunderland-confirmed-team-news-predicted-lineup-injury-latest-2026-premier-league-b1306506.html"
+    "title": "Man City vs Leeds preview",
+    "site": "The Stats Zone",
+    "href": "https://www.thestatszone.com/man-city-vs-leeds-preview-team-news-prediction-243433"
    },
    {
-    "title": "Premier League predicted lineups GW12",
-    "site": "Lineup Builder",
-    "href": "https://www.lineup-builder.co.uk/premier-league-predicted-lineups"
+    "title": "Barcelona vs Atlético preview",
+    "site": "Mes Gazette",
+    "href": "https://mesgazette.com/barcelona-vs-atletico-preview/"
    }
   ]
  }
