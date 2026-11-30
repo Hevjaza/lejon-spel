@@ -390,6 +390,12 @@ def trav(bet, notes, with_form=True):
                 "form": forms.get((r["id"], s["number"])),
             })
         live = [x for x in starts if not x["struken"] and x["odds"]]
+        # Tidiga/tunna vinnarpooler ger skräpodds (99.99 eller många identiska) – visa inte vinstchans då
+        if live and (sum(1 for x in live if x["odds"] >= 99.99) >= 0.25 * len(live)
+                     or len({x["odds"] for x in live}) < 0.5 * len(live)):
+            for x in starts:
+                x["odds"] = None
+            live = []
         if live:
             tot = sum(1 / x["odds"] for x in live)
             for x in live:
