@@ -65,6 +65,71 @@
    "match": "St Johnstone – St. Mirren",
    "sv": "Spelkanalen: 1 (62 % konfidens). St Mirren har lång skadelista och bytte nyligen tränare. Folket ligger högt på ettan (60 % mot oddsens 43 %).",
    "en": null
+  },
+  "stryktipset-4982-1": {
+   "match": "Brentford – Manchester City",
+   "sv": "Spelkanalen: 2 (55 % konfidens). City: Gvardiol borta, Rodri och Dias osäkra. Brentford saknar Henry, Hickey, Collins, Carvalho och Janelt; Callum Wilson osäker. Betii: tvåan är veckans drag (oddsen ~50 % mot folkets ~30 %).",
+   "en": "Sports Mole-modell: City 44 %, Brentford 31 %, kryss 24 %. City har bara en vinst på sex PL-matcher (senast 2-2 mot Arsenal); Brentford vann 4-0 på Old Trafford. Squawka m.fl.: Igor Thiago avstängd, Semenyo borta för City; över 2,5 mål och båda gör mål troligt."
+  },
+  "stryktipset-4982-2": {
+   "match": "Man Utd – Coventry",
+   "sv": "Spelkanalen: 1 (65 % konfidens). Pochettino ny tränare i United (första matchen), Lampard ny i Coventry. United saknar Shaw och Sesko; Coventry saknar Wright, Amenda, Eccles, Woolfenden, Awoniyi osäker. Spelkanalens Topptipset-text kallar den kupongens öppnaste match.",
+   "en": "Squawka tippar 2-1 till United och båda lagen gör mål. FotMob: Coventry utan Yirenkyi, Amenda, Woolfenden, Eccles, Wright och Awoniyi."
+  },
+  "stryktipset-4982-3": {
+   "match": "Aston Villa – Crystal Palace",
+   "sv": "Spelkanalen: 1 (65 % konfidens). Palace sist i tabellen med nya tränaren Thomas Frank; saknar Sarr, Tomiyasu och Riad. Villa har mest kryss på sistone, Onana och Ruggeri borta, Cash osäker (hjärnskakning).",
+   "en": null
+  },
+  "stryktipset-4982-4": {
+   "match": "Leeds – Ipswich",
+   "sv": "Spelkanalen spikar 1 (78 % konfidens). Leeds i form (3-0 mot Coventry), Bogle tillbaka efter avstängning. Ipswich nära strecket och saknar Leif Davis; spelar mot Coventry på tisdagen innan.",
+   "en": null
+  },
+  "stryktipset-4982-5": {
+   "match": "Nottingham – Brighton",
+   "sv": "Spelkanalen: 1 men bara 45 % konfidens och inga bekräftade avbräck. Oddsen gör Brighton till liten favorit medan folket streckar Forest – hemmaettan ser överstreckad ut.",
+   "en": null
+  },
+  "stryktipset-4982-6": {
+   "match": "Bournemouth – Hull",
+   "sv": "Spelkanalen: 1 (72 %, Topptipset-spik 82 %). Hull saknar Targett, Iroegbunam, Hughes och Ansah; Araujo osäker hos Bournemouth. Betii: veckans spik – oddsen ~69 % mot folkets ~50 %.",
+   "en": null
+  },
+  "stryktipset-4982-7": {
+   "match": "Cardiff – Lincoln",
+   "sv": "Spelkanalen: 1 (62 %). Lincoln har fem raka ligaförluster. Cardiff har lång skadelista (Lawlor, Osho, Chambers, Davies borta; Ng, Fish, Robertson osäkra). Lincoln saknar Darikwa, Melia och McGrandles.",
+   "en": null
+  },
+  "stryktipset-4982-8": {
+   "match": "Charlton – Birmingham",
+   "sv": "Spelkanalen: 2 (62 %). Charlton i botten med flera raka förluster och många skador (Godden, Kelman, Burke, Edwards). Birmingham saknar Laird, Buchanan och Wright. Betii: Charlton 1 är veckans fälla – klart överstreckad mot oddsen.",
+   "en": null
+  },
+  "stryktipset-4982-9": {
+   "match": "Norwich – Wrexham",
+   "sv": "Spelkanalen: 1 (58 %). Norwich i form under Clement (5-0 mot Bristol City). Wrexham i ”värsta skadekrisen”: Revan och O'Hare borta, Sheaf, Windass och Broadhead osäkra. Norwich saknar Crnac, Topic och Schlupp.",
+   "en": null
+  },
+  "stryktipset-4982-10": {
+   "match": "Portsmouth – West Bromwich",
+   "sv": "Spelkanalen: 2 men bara 45 % – kryss realistiskt. WBA saknar Price, Diakité, Collyer och Galves; Portsmouth saknar Bishop, Anderson, Kosznovszky och Arthur.",
+   "en": null
+  },
+  "stryktipset-4982-11": {
+   "match": "Stoke – QPR",
+   "sv": "Spelkanalen: 1 men bara 42 % – jämn match. QPR har bara tre förluster på 17 ligamatcher. Soumaré (Stoke) och Lamptey (QPR) osäkra. Folket streckar ettan klart mer än oddsen.",
+   "en": null
+  },
+  "stryktipset-4982-12": {
+   "match": "Wolverhampton – Southampton",
+   "sv": "Spelkanalen: 1 (62 %). Wolves tvåa i Championship (35 p på 18), Konan borta. Southampton: Schlotterbeck och Jander osäkra.",
+   "en": null
+  },
+  "stryktipset-4982-13": {
+   "match": "Peterborough – Oxford",
+   "sv": "Spelkanalen: 2 (58 %). Oxford elva raka utan förlust; Peterborough 22:a. Posh saknar O'Connor; Oxford saknar McDonnell, Kodua och Onyango.",
+   "en": null
   }
  },
  "trav": {
