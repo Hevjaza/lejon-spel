@@ -1,71 +1,6 @@
 {
  "_info": "Analysanteckningar (svenska + engelska källor). Nycklar: '<produkt>-<omgång>-<matchnr>' för fotboll, 'V75_<id>-<avd>' för trav. Uppdateras av Grok Bot-rutinen. Anteckningar visas bara om lagnamnen matchar omgången.",
  "football": {
-  "europatipset-2630-1": {
-   "match": "Brentford – Arsenal",
-   "sv": "Spelkanalen: 2 (72 % konfidens). Brentford saknar Igor Thiago (avstängd) och flera backar (Hickey, Collins, Henry). Edgeanalytics: tvåan överstreckad.",
-   "en": "Squawka tippar 0-1 och under 2,5 mål. Sports Mole: Saka och Zubimendi borta till ca 20 dec, Rice osäker (dött lår). DeepPreviews: Brentford har 14-3 i målskillnad på sex hemmamatcher, Arsenal spelar tre matcher på sju dagar."
-  },
-  "europatipset-2630-2": {
-   "match": "Manchester City – Leeds",
-   "sv": "Spelkanalen spikar 1 (78 % konfidens). City saknar Semenyo; Leeds saknar Mateo Joseph och avstängde Jayden Bogle.",
-   "en": "The Stats Zone och The90Pro räknar med en tät match där City vinner med 1-0 eller 2-0."
-  },
-  "europatipset-2630-3": {
-   "match": "Liverpool – Sunderland",
-   "sv": "Spelkanalen: 1 men bara 58 % konfidens. Liverpool i formsvacka (0-3 mot Nottingham), Gakpo och Ekitiké borta. Edgeanalytics: ettan klart överstreckad (88 % mot marknadens 72 %).",
-   "en": "FPL Dave och Squawka: Liverpool vinner en tät match, troligast 1-0. Sunderland saknar bl.a. Xhaka och Brobbey (Sports Mole m.fl.)."
-  },
-  "europatipset-2630-4": {
-   "match": "Newcastle – Man Utd",
-   "sv": "Spelkanalen: 1 (45 % konfidens). Edgeanalytics: ettan överstreckad, X och 2 understreckade.",
-   "en": "United ligger 19:e med 8 poäng och är utan seger i tio ligamatcher (Premier League News Now). Maguire avstängd, Sesko och Baleba borta, Rashford tveksam (Sports Mole). Squawka tippar 2-1, SoccerNews: Newcastle 'draw no bet'."
-  },
-  "europatipset-2630-5": {
-   "match": "Chelsea – Crystal Palace",
-   "sv": "Spelkanalen: 1 (72 % konfidens). Palace saknar Mateta och Pino (avstängda) samt Riad och Sarr (skadade). Edgeanalytics: ettan överstreckad (79 % mot 60 %).",
-   "en": "Squawka och SoccerNews ger Chelsea 61–65 % och tippar 2-1."
-  },
-  "europatipset-2630-6": {
-   "match": "Aston Villa – Everton",
-   "sv": "Spelkanalen: 1 (50 % konfidens). Everton saknar avstängde Tarkowski. Edgeanalytics: krysset överstreckat.",
-   "en": "Engelska modeller (ats.io, Predicted Edge) ger Villa en liten favoritroll, troligast 2-1 och över 2,5 mål."
-  },
-  "europatipset-2630-7": {
-   "match": "Bournemouth – Brighton",
-   "sv": "Spelkanalen: 1 (50 % konfidens). Brighton saknar Mitoma och Ferguson, Bournemouth har spelat Europa League i veckan. Folket och marknaden ligger nära varandra.",
-   "en": "Verdict.football och BetMGM: Bournemouth liten favorit (43–45 %), troligast 2-1."
-  },
-  "europatipset-2630-8": {
-   "match": "Hull – Nottingham",
-   "sv": "Spelkanalen: 2 (55 % konfidens). Edgeanalytics: ettan kraftigt överstreckad (43 % mot marknadens 24 %) – omgångens största streckobalans.",
-   "en": "FPL Dave: jämn match, Hull obesegrade hemma, modellen tror mest på 1-0 till Forest. Hull saknar bl.a. Targett och Iroegbunam."
-  },
-  "europatipset-2630-9": {
-   "match": "Barcelona – Atlético Madrid",
-   "sv": "Spelkanalen: 1 (62 % konfidens). Atlético har vunnit fem raka i ligan men saknar Lookman och Sørloth. Barça saknar avstängde Fermín López.",
-   "en": "Mes Gazette och Starting11 tippar 2-1 till Barcelona."
-  },
-  "europatipset-2630-10": {
-   "match": "Como – Cremonese",
-   "sv": "Spelkanalen: 1 (78 % konfidens), cupmatch (Coppa Italia) med risk för rotation. Spelkanalen pekar ut krysset som understreckat.",
-   "en": null
-  },
-  "europatipset-2630-11": {
-   "match": "Frankfurt – Dortmund",
-   "sv": "Spelkanalen: 2 (55 % konfidens). Cupmatch (DFB-Pokal) – inga bekräftade nyckelavbräck hittade. Folket och oddsen ligger nära varandra.",
-   "en": null
-  },
-  "europatipset-2630-12": {
-   "match": "Bochum – Augsburg",
-   "sv": "Spelkanalen: 2 (55 % konfidens) men varnar: Augsburg saknar flera backar (bl.a. Gouweleeuw) och Bochum slog ut Augsburg i fjolårets cup. Öppen match.",
-   "en": null
-  },
-  "europatipset-2630-13": {
-   "match": "St Johnstone – St. Mirren",
-   "sv": "Spelkanalen: 1 (62 % konfidens). St Mirren har lång skadelista och bytte nyligen tränare. Folket ligger högt på ettan (60 % mot oddsens 43 %).",
-   "en": null
-  },
   "stryktipset-4982-1": {
    "match": "Brentford – Manchester City",
    "sv": "Spelkanalen: 2 (55 % konfidens). City: Gvardiol borta, Rodri och Dias osäkra. Brentford saknar Henry, Hickey, Collins, Carvalho och Janelt; Callum Wilson osäker. Betii: tvåan är veckans drag (oddsen ~50 % mot folkets ~30 %).",
@@ -130,6 +65,71 @@
    "match": "Peterborough – Oxford",
    "sv": "Spelkanalen: 2 (58 %). Oxford elva raka utan förlust; Peterborough 22:a. Posh saknar O'Connor; Oxford saknar McDonnell, Kodua och Onyango.",
    "en": null
+  },
+  "europatipset-2631-1": {
+   "match": "Tottenham – Arsenal",
+   "sv": "Spelkanalen: 2 (55 % konfidens). Arsenal utan Saka (till ca 20 dec) och Zubimendi (till ca 13 dec), Rice väntas spela. Tottenham saknar Savio, Xavi Simons, Odobert och Mudryk; Tel, Bergvall och Adarabioyo osäkra. Spurs spelar mot Fulham redan torsdag.",
+   "en": "Squawka: tät derbymatch, under 2,5 mål, tippar 0-1 (Havertz). Arsenal topp med 29–30 p mot Tottenhams 18. ArsenalCore: Saliba väntas starta bredvid Gabriel."
+  },
+  "europatipset-2631-2": {
+   "match": "Newcastle – Sunderland",
+   "sv": "Spelkanalen: 1 (62 %). Sunderland har lång skadelista (Xhaka, Diarra, Mundle borta; Ballard, Brobbey, Alderete osäkra). Newcastle saknar Livramento och Jaouen, Joelinton och Miley osäkra. OBS: folket 84 % på ettan mot oddsens ca 52 % – ettan kraftigt överstreckad.",
+   "en": "Squawka: tight, lågmålsderby, tippar 1-0. Sunderland utan seger i fem ligamatcher och Meunier avstängd enligt Football Fixtures/NewcastleWorld."
+  },
+  "europatipset-2631-3": {
+   "match": "Everton – Fulham",
+   "sv": "Spelkanalen: 1 (55 %). Everton saknar Tarkowski (avstängd) och Nørgaard (akilles). Fulham utan Bobb, Lecomte och Smith Rowe; Joachim Andersen osäker. Everton har tät matchning.",
+   "en": "Squawka och Onside: Everton svag favorit (ca 41–44 %), tippar 1-0 med Barry som hot."
+  },
+  "europatipset-2631-4": {
+   "match": "Lazio – Atalanta",
+   "sv": "Spelkanalen: 1 (56 %). Atalanta i kris efter tränarbyte till Sarri (0-3 i en av första matcherna), saknar Hien, Kossounou och Pompei; Raspadori osäker. Lazio utan Tavares och Sutalo, Taylor osäker. Curva Nord tillbaka på läktaren.",
+   "en": "The Stats Zone och FootballEdge tippar 2-1 till Lazio. ANSA: Raspadori fortsatt osäker."
+  },
+  "europatipset-2631-5": {
+   "match": "Juventus – Udinese",
+   "sv": "Spelkanalen: 1 (62 %). Juventus saknar Kolo Muani (avstängd), Yildiz, Locatelli, Thuram och Grabara. Udinese utan Bertola, Karlström (avstängd) och Gueye; Davis och Piotrowski osäkra. Folket 89 % på ettan – överstreckad mot oddsen.",
+   "en": "Modeller ger Juventus ca 66–72 %; troligaste resultat 2-0."
+  },
+  "europatipset-2631-6": {
+   "match": "Milan – Parma",
+   "sv": "Spelkanalen spikar 1 (90 % konfidens). Parma näst sist med 8 poäng och nytt tränarbyte (Gilardino). Milan saknar Chukwueze m.fl.; Modrić, Bartesaghi och Pavlović osäkra.",
+   "en": "Engelska förhandsanalyser: Milan fyra raka ligasegrar, Parma förlorat två raka – tippar 2-0."
+  },
+  "europatipset-2631-7": {
+   "match": "Athletic Bilbao – Real Madrid",
+   "sv": "Spelkanalen: 2 (62 %). Athletic saknar Guruzeta (korsband), Sannadi, Vivian och Yuri; Ruiz de Galarreta avstängd. Madrid utan Rodrygo, Endrick och Asencio; Konaté osäker. Uppgifterna om Bellingham går isär (Spelkanalen: tillbaka efter avstängning; Squadmind: avstängd).",
+   "en": "Squadmind: Real 62 %, oavgjort 21 %, Athletic 18 %; väntat 1-2 och båda lagen gör mål."
+  },
+  "europatipset-2631-8": {
+   "match": "Getafe – Valencia",
+   "sv": "Spelkanalen: 1 men bara 55 % – öppen match. Getafe utan Uche (korsband) och Juanmi; Mayoral osäker. Valencia saknar Otorbi, Vázquez osäker, Foulquier tillbaka.",
+   "en": "Engelska förhandsanalyser: båda på 13 poäng, Getafe mållösa i fem raka – kryss troligast, Valencia svag favorit om Sadiq spelar."
+  },
+  "europatipset-2631-9": {
+   "match": "Atlético Madrid – Real Betis",
+   "sv": "Spelkanalen: 1 (72 %). Atlético saknar Sørloth, Lookman och Cristian Romero; Pubill avstängd. Betis utan Conde, Ruibal och Barea.",
+   "en": "Engelska förhandsanalyser: Atlético ca 58–59 % att vinna, tippar 2-1."
+  },
+  "europatipset-2631-10": {
+   "match": "Schalke 04 – Dortmund",
+   "sv": "Spelkanalen: 2 (72 %). Schalke i botten och har haft defensiv kollaps (1-8 mot Paderborn), Ebimbe borta. Dortmund leder ligan.",
+   "en": "bet365 News/Football Today: Dortmund 2-0 (Guirassy, Beier). BVB saknar Can, Konstantelias, Inácio m.fl.; Sabitzer osäker."
+  },
+  "europatipset-2631-11": {
+   "match": "Elversberg – Stuttgart",
+   "sv": "Spelkanalen: 2 (60 %). Elversberg tre raka förluster (bl.a. 0-5 mot Köln), saknar Seifert och Mickelson. Stuttgart har tät matchning med CL mot Lille tre dagar senare.",
+   "en": "Engelska förhandsanalyser tippar 1-2. Stuttgart utan bl.a. Stiller och Zagadou."
+  },
+  "europatipset-2631-12": {
+   "match": "Marseille – Nice",
+   "sv": "Spelkanalen: 1 (60 %). Marseille saknar Cornelius; Højbjerg och Emerson osäkra. Nice har flera skadade i försvar och mittfält.",
+   "en": "Engelska förhandsanalyser: Gouiri mål i sex raka; tippar 2-1. Nice utan Bombito, Mendy och Abergel."
+  },
+  "europatipset-2631-13": {
+   "match": "Rennes – Brest",
+   "sv": "Spelkanalen: 2 men bara 38 % – kupongens öppnaste match. Rennes har sparkat Haise, ingen seger sedan 25 okt; Thomasson avstängd, Samba osäker. Brest fyra raka segrar och fyra raka nollor. Folket bara 15 % på tvåan – möjlig skräll.",
+   "en": "Engelska förhandsanalyser: Brest fyra i tabellen, Rennes 11:a utan seger i sex; tippar 1-2."
   }
  },
  "trav": {
@@ -159,38 +159,6 @@
   },
   "V75_2026-12-05_6_5-7": {
    "sv": "Travnet: 2 Langli etta, 7 Monster Wine (kanonform) och 12 Godfather. Rank 2-7-12-6-11.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-1": {
-   "sv": "Sportbladet spikar 6 Florio I.T. (två raka segrar, ensamt springspår). Motbud 8 Funny Guy, skräll 2 Good Habit.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-2": {
-   "sv": "Sportbladet spikar 1 Qule Sting (kvick, håller innerspåret). Motbud 2 Reilly Westwood (folkets storfavorit), skräll 12 Honor Combo.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-3": {
-   "sv": "Sportbladet spikar 1 Mizai (klar spetsfavorit). Motbud 7 Kinky Boots och 8 Epsom As, skräll 2 Versace Face (folkets favorit). OBS: 7 Kinky Boots är struken.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-4": {
-   "sv": "Sportbladet: tipsetta 10 Always V.G. men garderar brett. Motbud 5 Stella Cadente D.E. och 1 Sunlight Prince. Måstestreck 7 Måneskin. Folket ligger tungt på 4 Flys Unexpected. ATG 2 dec: 12 Hard Style struken.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-5": {
-   "sv": "Sportbladet: 5 Granbarksborren etta, motbud 3 Vejmo Kungen och 6 Alm Jerker. Måstestreck 9 Stavre Maggan. ATG 2 dec: 1 Hulte Rebecca struken.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-6": {
-   "sv": "Sportbladet: 1 Global Gladiator etta men garderar. Motbud 5 Golden Tones och 7 Muscle Valley. Måstestreck 2 Penny Sting.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-7": {
-   "sv": "Sportbladet: 7 Warhol etta, motbud 1 Evergreen Bar och 10 Full Speed Forward, skräll 9 Hercules Godiva.",
-   "en": null
-  },
-  "V86_2026-12-02_40_1-8": {
-   "sv": "Sportbladet: 2 You to Gangster klar etta (möjligt spikbud). Motbud 5 Hickovelocissimo (spetsfavorit) och 8 Hatrick Match (folkets storfavorit). Skräll 1 Daisy Vik.",
    "en": null
   }
  },
